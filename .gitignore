@@ -1,0 +1,33 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Bytecode e cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Cache de ferramentas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Relatórios e artefatos de teste
+test-results/
+playwright-report/
+allure-results/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# IDEs / editores
+.idea/
+.vscode/
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
